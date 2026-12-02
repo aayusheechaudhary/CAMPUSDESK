@@ -53,7 +53,7 @@ No install or build step is needed.
 
 1. Clone the repo
    ```bash
-   git clone https://github.com/<your-username>/campusdesk.git
+   git clone https://github.com/aayusheechaudhary/campusdesk.git
    cd campusdesk
    ```
 2. Open `index.html` in your browser, or use the **Live Server** extension in VS Code (right-click `index.html` → Open with Live Server).
